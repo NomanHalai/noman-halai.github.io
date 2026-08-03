@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 40, "column": 0}, "map": {"version":3,"sources":["file:///Users/arsh/Documents/NomanHalai-Portfolio/pages/_document.js"],"sourcesContent":["import { Html, Head, Main, NextScript } from \"next/document\";\n\nexport default function Document() {\n  return (\n    <Html lang=\"en\">\n      <Head />\n      <body className=\"antialiased\">\n        <Main />\n        <NextScript />\n      </body>\n    </Html>\n  );\n}\n"],"names":["Document","lang","className"],"mappings":";;;;;AAAA;;;AAEe,SAASA;IACtB,qBACE,qKAAC,yKAAI;QAACC,MAAK;;0BACT,qKAAC,yKAAI;;;;;0BACL,qKAAC;gBAAKC,WAAU;;kCACd,qKAAC,yKAAI;;;;;kCACL,qKAAC,+KAAU;;;;;;;;;;;;;;;;;AAInB"}}]
-}

@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/Documents/NomanHalai-Portfolio/components/Stats.module.css"],"sourcesContent":[".section {\n  display: flex;\n  flex-direction: column;\n  gap: 1.5rem;\n}\n\n.grid {\n  display: grid;\n  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));\n  gap: 1rem;\n}\n\n.item {\n  background: rgba(255,255,255,0.02);\n  border: 1px solid rgba(255,255,255,0.05);\n  border-radius: 12px;\n  padding: 1.5rem;\n  text-align: center;\n  transition: all 0.3s ease;\n}\n\n.item:hover {\n  background: rgba(255,255,255,0.04);\n  transform: translateY(-2px);\n}\n\n.num {\n  font-family: 'Syne', sans-serif;\n  font-size: 2.5rem;\n  font-weight: 800;\n  color: var(--accent);\n  line-height: 1;\n  margin-bottom: 0.5rem;\n}\n\n.label {\n  font-family: 'DM Mono', monospace;\n  font-size: 0.8rem;\n  color: var(--text-muted);\n  text-transform: uppercase;\n  letter-spacing: 0.08em;\n  font-weight: 500;\n}\n\n@media (max-width: 700px) {\n  .grid { gap: 1rem; }\n  .num { font-size: 2rem; }\n}\n"],"names":[],"mappings":"AAAA;;;;;;AAMA;;;;;;AAMA;;;;;;;;;AASA;;;;;AAKA;;;;;;;;;AASA;;;;;;;;;AASA;EACE;;;;EACA"}}]
-}

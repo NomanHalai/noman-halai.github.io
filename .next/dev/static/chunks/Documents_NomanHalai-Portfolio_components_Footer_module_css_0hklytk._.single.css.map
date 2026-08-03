@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/Documents/NomanHalai-Portfolio/components/Footer.module.css"],"sourcesContent":[".footer {\n  background: var(--bg);\n  border-top: 1px solid var(--border2);\n  padding: 2rem 3rem;\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n}\n\n.logo {\n  font-family: 'Syne', sans-serif;\n  font-weight: 800;\n  color: var(--accent);\n  font-size: 1rem;\n  letter-spacing: 0.05em;\n}\n\n.copy {\n  font-family: 'DM Mono', monospace;\n  font-size: 0.75rem;\n  color: var(--text-dim);\n}\n\n@media (max-width: 700px) {\n  .footer { flex-direction: column; gap: 1rem; text-align: center; padding: 2rem 1.5rem; }\n}\n"],"names":[],"mappings":"AAAA;;;;;;;;;AASA;;;;;;;;AAQA;;;;;;AAMA;EACE"}}]
-}

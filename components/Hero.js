@@ -4,7 +4,7 @@ export default function Hero({ data }) {
   return (
     <header className={styles.hero}>
       <div className={styles.profileContainer}>
-        <img src="/profile.jpg" alt={data.name} className={styles.profilePhoto} />
+        <img src="/Profile.jpg" alt={data.name} className={styles.profilePhoto} />
       </div>
       <h1 className={styles.name}>
         {data.name}

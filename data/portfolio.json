@@ -70,6 +70,13 @@
   ],
   "projects": [
     {
+      "num": "00",
+      "period": "Jun 2025 — Present",
+      "name": "EnterpriseTek",
+      "role": "Full-Stack .NET Developer",
+      "desc": "Enterprise warehouse & fulfillment management system handling the full order lifecycle, inventory, client storefronts, and billing. Developed with ASP.NET Core MVC, SQL Server, and Azure AD. Integrated Salesforce, Auth0, and custom PDF/ZPL printing for warehouse operations."
+    },
+    {
       "num": "01",
       "period": "Feb 2025 — Aug 2025",
       "name": "Visitor Management System",
@@ -78,7 +85,7 @@
     },
     {
       "num": "02",
-      "period": "Oct 2022 — Present",
+      "period": "Oct 2022 — May 2025",
       "name": "MarketSync",
       "role": "Full-Stack Developer",
       "desc": "Enterprise-level toolset for managing email campaigns, print mailings, and event workflows. Integrated with Salesforce via secure .NET APIs with scalable modules for large client needs."

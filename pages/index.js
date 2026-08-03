@@ -30,13 +30,19 @@ export default function Home() {
   <meta name="google-site-verification" content="BGIWdPCDvn9y_fTqJFmvWDT912mb-_AsbKxy1-ClCE4" />
       </Head>
 
-      <Navbar />
-      <Hero data={data} />
-      <Stats stats={data.stats} />
-      <Skills skills={data.skills} />
-      <Experience experience={data.experience} />
-      <Projects projects={data.projects} />
-      <Contact data={data} />
+      <main className="split-layout">
+        <div className="split-left">
+          <Hero data={data} />
+        </div>
+        <div className="split-right">
+          <Experience experience={data.experience} />
+          <Projects projects={data.projects} />
+          <Skills skills={data.skills} />
+          <Stats stats={data.stats} />
+          <Contact data={data} />
+        </div>
+        <Navbar />
+      </main>
       <Footer data={data} />
     </>
   );

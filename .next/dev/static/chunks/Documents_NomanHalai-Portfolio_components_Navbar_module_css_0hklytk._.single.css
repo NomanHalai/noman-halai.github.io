@@ -1,0 +1,55 @@
+/* [project]/Documents/NomanHalai-Portfolio/components/Navbar.module.css [client] (css) */
+.Navbar-module__VnBzpG__nav {
+  z-index: 100;
+  position: fixed;
+  top: 50%;
+  right: 3rem;
+  transform: translateY(-50%);
+}
+
+.Navbar-module__VnBzpG__links {
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 1.5rem;
+  list-style: none;
+  display: flex;
+}
+
+.Navbar-module__VnBzpG__links a {
+  color: var(--text-muted);
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  flex-direction: row-reverse;
+  align-items: center;
+  gap: 1.5rem;
+  font-size: .75rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all .3s;
+  display: flex;
+}
+
+.Navbar-module__VnBzpG__links a:before {
+  content: "";
+  background-color: var(--text-dim);
+  width: 25px;
+  height: 1px;
+  transition: all .3s;
+}
+
+.Navbar-module__VnBzpG__links a:hover {
+  color: var(--text);
+}
+
+.Navbar-module__VnBzpG__links a:hover:before {
+  background-color: var(--text);
+  width: 50px;
+}
+
+@media (max-width: 1024px) {
+  .Navbar-module__VnBzpG__nav {
+    display: none;
+  }
+}
+
+/*# sourceMappingURL=Documents_NomanHalai-Portfolio_components_Navbar_module_css_0hklytk._.single.css.map*/

@@ -1,19 +1,29 @@
 .section {
-  padding: 6rem 3rem;
-  background: var(--bg2);
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.title {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
 }
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 1.5rem;
+  grid-template-columns: 1fr;
+  gap: 1rem;
 }
 
 .card {
-  background: var(--bg3);
+  background: rgba(26, 32, 53, 0.4);
   border: 1px solid var(--border2);
-  border-radius: 16px;
-  padding: 1.75rem;
+  border-radius: 12px;
+  padding: 1rem;
   transition: border-color 0.3s, transform 0.3s;
   position: relative;
   overflow: hidden;
@@ -24,7 +34,6 @@
   position: absolute;
   top: 0; left: 0; right: 0;
   height: 2px;
-  border-radius: 16px 16px 0 0;
 }
 
 .blue::before  { background: var(--accent); }
@@ -33,28 +42,32 @@
 .amber::before { background: var(--amber); }
 .coral::before { background: var(--coral); }
 
-.card:hover { border-color: var(--accent); transform: translateY(-4px); }
+.card:hover { border-color: var(--accent); transform: translateX(4px); }
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
 
 .icon {
-  font-size: 1.75rem;
-  margin-bottom: 1rem;
+  font-size: 1.25rem;
   line-height: 1;
-  display: block;
 }
 
 .cardTitle {
   font-family: 'Syne', sans-serif;
-  font-size: 1rem;
+  font-size: 0.9rem;
   font-weight: 700;
   color: var(--text);
-  margin-bottom: 0.75rem;
 }
 
 .tags { display: flex; flex-wrap: wrap; gap: 6px; }
 
 .tag {
-  font-size: 0.72rem;
-  padding: 4px 10px;
+  font-size: 0.65rem;
+  padding: 3px 8px;
   border-radius: 100px;
   font-family: 'DM Mono', monospace;
   letter-spacing: 0.03em;
@@ -66,7 +79,3 @@
 .purpleTag { background: rgba(167,139,250,0.1); border-color: rgba(167,139,250,0.2); color: var(--purple); }
 .amberTag  { background: rgba(251,191,36,0.1);  border-color: rgba(251,191,36,0.2);  color: var(--amber); }
 .coralTag  { background: rgba(248,113,113,0.1); border-color: rgba(248,113,113,0.2); color: var(--coral); }
-
-@media (max-width: 700px) {
-  .section { padding: 4rem 1.5rem; }
-}

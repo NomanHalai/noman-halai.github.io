@@ -3,17 +3,15 @@ import styles from './Experience.module.css';
 export default function Experience({ experience }) {
   return (
     <section id="experience" className={styles.section}>
-      <span className="section-tag">// where I&apos;ve worked</span>
-      <h2 className="section-title">Work <span className="accent">Experience</span></h2>
+      <h3 className={styles.title}>Experience</h3>
       <div className={styles.timeline}>
-        {experience.map((exp, i) => (
-          <div className={styles.item} key={i}>
-            <div className={styles.date}>{exp.period}</div>
-            <div className={`${styles.dot} ${styles[exp.color + 'Dot']}`}></div>
-            <div className={styles.body}>
-              <div className={styles.role}>{exp.role}</div>
-              <div className={styles.company}>{exp.company}</div>
-              <p className={styles.desc}>{exp.desc}</p>
+        {experience.map((job, idx) => (
+          <div key={idx} className={styles.item}>
+            <div className={styles.period}>{job.period}</div>
+            <div className={styles.content}>
+              <h4 className={styles.role}>{job.role}</h4>
+              <div className={styles.company}>{job.company}</div>
+              <p className={styles.desc}>{job.description}</p>
             </div>
           </div>
         ))}

@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/Documents/NomanHalai-Portfolio/components/Navbar.module.css"],"sourcesContent":[".nav {\n  position: fixed;\n  right: 3rem;\n  top: 50%;\n  transform: translateY(-50%);\n  z-index: 100;\n}\n\n.links {\n  display: flex;\n  flex-direction: column;\n  gap: 1.5rem;\n  list-style: none;\n  align-items: flex-end;\n}\n\n.links a {\n  font-size: 0.75rem;\n  color: var(--text-muted);\n  text-decoration: none;\n  font-weight: 700;\n  letter-spacing: 0.2em;\n  text-transform: uppercase;\n  transition: all 0.3s ease;\n  display: flex;\n  align-items: center;\n  gap: 1.5rem;\n  flex-direction: row-reverse;\n}\n\n.links a::before {\n  content: '';\n  width: 25px;\n  height: 1px;\n  background-color: var(--text-dim);\n  transition: all 0.3s ease;\n}\n\n.links a:hover { \n  color: var(--text); \n}\n\n.links a:hover::before {\n  width: 50px;\n  background-color: var(--text);\n}\n\n@media (max-width: 1024px) {\n  .nav { display: none; }\n}\n"],"names":[],"mappings":"AAAA;;;;;;;;AAQA;;;;;;;;AAQA;;;;;;;;;;;;;;AAcA;;;;;;;;AAQA;;;;AAIA;;;;;AAKA;EACE"}}]
+}

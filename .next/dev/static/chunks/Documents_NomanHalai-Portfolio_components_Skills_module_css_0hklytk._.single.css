@@ -1,0 +1,131 @@
+/* [project]/Documents/NomanHalai-Portfolio/components/Skills.module.css [client] (css) */
+.Skills-module__AgXQ5W__section {
+  flex-direction: column;
+  gap: 2rem;
+  display: flex;
+}
+
+.Skills-module__AgXQ5W__title {
+  color: var(--text);
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  font-family: Syne, sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.Skills-module__AgXQ5W__grid {
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  display: grid;
+}
+
+.Skills-module__AgXQ5W__card {
+  border: 1px solid var(--border2);
+  background: #1a203566;
+  border-radius: 12px;
+  padding: 1rem;
+  transition: border-color .3s, transform .3s;
+  position: relative;
+  overflow: hidden;
+}
+
+.Skills-module__AgXQ5W__card:before {
+  content: "";
+  height: 2px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+
+.Skills-module__AgXQ5W__blue:before {
+  background: var(--accent);
+}
+
+.Skills-module__AgXQ5W__green:before {
+  background: var(--green);
+}
+
+.Skills-module__AgXQ5W__purple:before {
+  background: var(--purple);
+}
+
+.Skills-module__AgXQ5W__amber:before {
+  background: var(--amber);
+}
+
+.Skills-module__AgXQ5W__coral:before {
+  background: var(--coral);
+}
+
+.Skills-module__AgXQ5W__card:hover {
+  border-color: var(--accent);
+  transform: translateX(4px);
+}
+
+.Skills-module__AgXQ5W__cardHeader {
+  align-items: center;
+  gap: .75rem;
+  margin-bottom: .75rem;
+  display: flex;
+}
+
+.Skills-module__AgXQ5W__icon {
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.Skills-module__AgXQ5W__cardTitle {
+  color: var(--text);
+  font-family: Syne, sans-serif;
+  font-size: .9rem;
+  font-weight: 700;
+}
+
+.Skills-module__AgXQ5W__tags {
+  flex-wrap: wrap;
+  gap: 6px;
+  display: flex;
+}
+
+.Skills-module__AgXQ5W__tag {
+  letter-spacing: .03em;
+  border: 1px solid;
+  border-radius: 100px;
+  padding: 3px 8px;
+  font-family: DM Mono, monospace;
+  font-size: .65rem;
+}
+
+.Skills-module__AgXQ5W__blueTag {
+  color: var(--accent2);
+  background: #4f8ef71a;
+  border-color: #4f8ef733;
+}
+
+.Skills-module__AgXQ5W__greenTag {
+  color: var(--green);
+  background: #34d3991a;
+  border-color: #34d39933;
+}
+
+.Skills-module__AgXQ5W__purpleTag {
+  color: var(--purple);
+  background: #a78bfa1a;
+  border-color: #a78bfa33;
+}
+
+.Skills-module__AgXQ5W__amberTag {
+  color: var(--amber);
+  background: #fbbf241a;
+  border-color: #fbbf2433;
+}
+
+.Skills-module__AgXQ5W__coralTag {
+  color: var(--coral);
+  background: #f871711a;
+  border-color: #f8717133;
+}
+
+/*# sourceMappingURL=Documents_NomanHalai-Portfolio_components_Skills_module_css_0hklytk._.single.css.map*/

@@ -1,0 +1,79 @@
+/* [project]/Documents/NomanHalai-Portfolio/components/Experience.module.css [client] (css) */
+.Experience-module__Blz8Kq__section {
+  flex-direction: column;
+  gap: 2rem;
+  display: flex;
+}
+
+.Experience-module__Blz8Kq__title {
+  color: var(--text);
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  font-family: Syne, sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.Experience-module__Blz8Kq__timeline {
+  flex-direction: column;
+  gap: 3rem;
+  display: flex;
+}
+
+.Experience-module__Blz8Kq__item {
+  grid-template-columns: 120px 1fr;
+  gap: 2rem;
+  transition: all .3s;
+  display: grid;
+}
+
+.Experience-module__Blz8Kq__item:hover {
+  background: #ffffff05;
+  border-radius: 12px;
+  margin: -1rem;
+  padding: 1rem;
+}
+
+.Experience-module__Blz8Kq__period {
+  color: var(--text-muted);
+  text-transform: uppercase;
+  opacity: .7;
+  margin-top: .25rem;
+  font-family: DM Mono, monospace;
+  font-size: .85rem;
+}
+
+.Experience-module__Blz8Kq__role {
+  margin-bottom: 2px;
+  font-family: Syne, sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.Experience-module__Blz8Kq__company {
+  color: var(--accent);
+  font-family: DM Mono, monospace;
+  font-size: .85rem;
+}
+
+@media (max-width: 700px) {
+  .Experience-module__Blz8Kq__item {
+    grid-template-columns: 1fr;
+    gap: .5rem;
+    margin-bottom: 1rem;
+  }
+
+  .Experience-module__Blz8Kq__item:after, .Experience-module__Blz8Kq__dot {
+    display: none;
+  }
+
+  .Experience-module__Blz8Kq__body {
+    padding-left: 0;
+  }
+
+  .Experience-module__Blz8Kq__date {
+    text-align: left;
+  }
+}
+
+/*# sourceMappingURL=Documents_NomanHalai-Portfolio_components_Experience_module_css_0hklytk._.single.css.map*/

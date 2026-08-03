@@ -1,0 +1,56 @@
+/* [project]/Documents/NomanHalai-Portfolio/components/Stats.module.css [client] (css) */
+.Stats-module__Uj5gwG__section {
+  flex-direction: column;
+  gap: 1.5rem;
+  display: flex;
+}
+
+.Stats-module__Uj5gwG__grid {
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 1rem;
+  display: grid;
+}
+
+.Stats-module__Uj5gwG__item {
+  text-align: center;
+  background: #ffffff05;
+  border: 1px solid #ffffff0d;
+  border-radius: 12px;
+  padding: 1.5rem;
+  transition: all .3s;
+}
+
+.Stats-module__Uj5gwG__item:hover {
+  background: #ffffff0a;
+  transform: translateY(-2px);
+}
+
+.Stats-module__Uj5gwG__num {
+  color: var(--accent);
+  margin-bottom: .5rem;
+  font-family: Syne, sans-serif;
+  font-size: 2.5rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.Stats-module__Uj5gwG__label {
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  font-family: DM Mono, monospace;
+  font-size: .8rem;
+  font-weight: 500;
+}
+
+@media (max-width: 700px) {
+  .Stats-module__Uj5gwG__grid {
+    gap: 1rem;
+  }
+
+  .Stats-module__Uj5gwG__num {
+    font-size: 2rem;
+  }
+}
+
+/*# sourceMappingURL=Documents_NomanHalai-Portfolio_components_Stats_module_css_0hklytk._.single.css.map*/

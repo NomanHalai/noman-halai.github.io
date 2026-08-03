@@ -1,70 +1,62 @@
-.section { padding: 6rem 3rem; }
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.title {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
 
 .item {
   display: grid;
-  grid-template-columns: 200px 1fr;
-  gap: 3rem;
-  margin-bottom: 4rem;
-  position: relative;
+  grid-template-columns: 120px 1fr;
+  gap: 2rem;
+  transition: all 0.3s ease;
 }
 
-.item::after {
-  content: '';
-  position: absolute;
-  left: 200px;
-  top: 0; bottom: -4rem;
-  width: 1px;
-  background: var(--border2);
+.item:hover {
+  background: rgba(255,255,255,0.02);
+  border-radius: 12px;
+  padding: 1rem;
+  margin: -1rem;
 }
 
-.item:last-child::after { display: none; }
-
-.date {
+.period {
   font-family: 'DM Mono', monospace;
-  font-size: 0.8rem;
+  font-size: 0.85rem;
   color: var(--text-muted);
-  padding-top: 4px;
-  text-align: right;
+  text-transform: uppercase;
+  margin-top: 0.25rem;
+  opacity: 0.7;
 }
-
-.dot {
-  position: absolute;
-  left: calc(200px - 5px);
-  top: 8px;
-  width: 11px; height: 11px;
-  border-radius: 50%;
-  z-index: 1;
-}
-
-.blueDot   { background: var(--accent);  box-shadow: 0 0 12px var(--accent); }
-.purpleDot { background: var(--purple); box-shadow: 0 0 12px var(--purple); }
-
-.body { padding-left: 3rem; }
 
 .role {
   font-family: 'Syne', sans-serif;
-  font-size: 1.3rem;
+  font-size: 1.1rem;
   font-weight: 700;
-  margin-bottom: 4px;
+  margin-bottom: 2px;
 }
 
 .company {
   font-family: 'DM Mono', monospace;
   font-size: 0.85rem;
   color: var(--accent);
-  margin-bottom: 0.75rem;
-}
-
-.desc {
-  font-size: 0.95rem;
-  color: var(--text-muted);
-  line-height: 1.8;
-  font-weight: 300;
 }
 
 @media (max-width: 700px) {
-  .section { padding: 4rem 1.5rem; }
-  .item { grid-template-columns: 1fr; gap: 0.5rem; }
+  .item { grid-template-columns: 1fr; gap: 0.5rem; margin-bottom: 1rem; }
   .item::after { display: none; }
   .dot { display: none; }
   .body { padding-left: 0; }

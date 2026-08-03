@@ -94,3 +94,64 @@ a { text-decoration: none; }
   from { opacity: 0; transform: translateY(30px); }
   to { opacity: 1; transform: translateY(0); }
 }
+
+/* Premium Split Screen UI Base Classes */
+.split-layout {
+  max-width: 1200px;
+  margin: 0 auto;
+  min-height: 100vh;
+  display: flex;
+  gap: 4rem;
+  padding: 0 4rem;
+}
+
+.split-left {
+  position: sticky;
+  top: 0;
+  width: 45%;
+  height: 100vh;
+  padding: 4rem 0;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.split-left::-webkit-scrollbar {
+  display: none;
+}
+
+.split-right {
+  width: 55%;
+  padding: 6rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8rem;
+}
+
+@media (max-width: 1024px) {
+  .split-layout {
+    flex-direction: column;
+    gap: 0;
+    padding: 0 2rem;
+  }
+  .split-left {
+    position: relative;
+    width: 100%;
+    height: auto;
+    min-height: 80vh;
+    padding: 6rem 0 3rem;
+  }
+  .split-right {
+    width: 100%;
+    padding: 3rem 0 6rem;
+    gap: 5rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .split-layout {
+    padding: 0 1.5rem;
+  }
+}
